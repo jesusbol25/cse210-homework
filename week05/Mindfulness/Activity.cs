@@ -28,7 +28,7 @@ public class Activity
     {
         for (int i = 0; i < seconds; i++)
         {
-            Console.Write("|");
+            Console.Write("|/ - \\");
             Thread.Sleep(250);
             Console.Write("\b \b");
             Console.Write("/");
